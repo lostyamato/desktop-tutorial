@@ -1,0 +1,17 @@
+{
+  "name": "desktop-tutorial static site",
+  "install": "python3 .cursor/generate_index.py",
+  "terminals": [
+    {
+      "name": "static-site",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0",
+      "description": "Serves the saved article pages and the generated index.html at http://localhost:8000"
+    }
+  ],
+  "ports": [
+    {
+      "name": "static site",
+      "port": 8000
+    }
+  ]
+}
